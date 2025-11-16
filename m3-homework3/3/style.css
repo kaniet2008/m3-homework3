@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(0deg, #00627a 0%, #00ba79 100%);
+    font-family: 'Roboto';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    background-color: #fff;
+    width: 600px;
+    padding: 30px 20px;
+    border-radius: 10px;
+}
+
+.add_task {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.add_task input{
+    width: 100%;
+    font-size: 24px;
+    padding: 5px 15px;
+}
+
+.tasks li{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.add_task button{
+    background-color: #c107ff;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.done {
+    background-color: #007bff !important;
+    color: white;
+}
